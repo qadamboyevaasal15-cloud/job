@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobCenter - Ish Borish Xizmati</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo"><i class="fas fa-briefcase"></i> Job<span>Center</span></h1>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Bosh sahifa</a></li>
+                    <li><a href="#jobs">Ishlar</a></li>
+                    <li><a href="#companies">Kompaniyalar</a></li>
+                    <li><a href="#resumes">Rezyumelar</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <a href="#login" class="btn-login">Kirish</a>
+                    <a href="#register" class="btn-primary">Ro'yxatdan o'tish</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Orzudagi ishni toping</h1>
+            <p>Eng yaxshi kompaniyalarda eng yaxshi ish o'rinlarini toping. Hozir boshlang!</p>
+            <div class="search-box">
+                <input type="text" placeholder="Lavozim yoki kalit so'z">
+                <select>
+                    <option>Shahar</option>
+                    <option>Toshkent</option>
+                    <option>Samarkand</option>
+                    <option>Buxoro</option>
+                </select>
+                <select>
+                    <option>Kategoriya</option>
+                    <option>IT</option>
+                    <option>Moliya</option>
+                    <option>Marketing</option>
+                    <option>Ta'lim</option>
+                </select>
+                <button class="btn-search"><i class="fas fa-search"></i> Qidiruv</button>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="categories">
+            <div class="category-card"><div class="icon">💻</div><h3>IT</h3><p>500+ ish</p></div>
+            <div class="category-card"><div class="icon">💰</div><h3>Moliya</h3><p>200+ ish</p></div>
+            <div class="category-card"><div class="icon">📈</div><h3>Marketing</h3><p>150+ ish</p></div>
+            <div class="category-card"><div class="icon">📚</div><h3>Ta'lim</h3><p>100+ ish</p></div>
+            <div class="category-card"><div class="icon">🏥</div><h3>Sog'liq</h3><p>80+ ish</p></div>
+        </section>
+
+        <section class="jobs" id="jobs">
+            <h2 class="section-title">So'nggi Ishlar</h2>
+            <div class="job-list" id="jobList"></div>
+        </section>
+
+        <section class="companies" id="companies">
+            <h2 class="section-title">Ish Beruvchilar</h2>
+            <div class="company-grid" id="companyGrid"></div>
+        </section>
+
+        <section class="stats">
+            <div class="stat"><span class="number">5000+</span><span class="label">Ish o'rinlari</span></div>
+            <div class="stat"><span class="number">1000+</span><span class="label">Kompaniyalar</span></div>
+            <div class="stat"><span class="number">50000+</span><span class="label">Nomzodlar</span></div>
+            <div class="stat"><span class="number">10000+</span><span class="label">Ishga olindi</span></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fas fa-briefcase"></i> Job<span>Center</span></h3>
+                    <p>Eng yaxshi ish xizmati. Sizning kelajagingiz - bizning ishımız.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Havolalar</h4>
+                    <a href="#">Ishlar</a>
+                    <a href="#">Kompaniyalar</a>
+                    <a href="#">Rezyumelar</a>
+                </div>
+                <div class="footer-col">
+                    <h4>A'loqa</h4>
+                    <p>+998 90 123-45-67</p>
+                    <p>info@jobcenter.uz</p>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>© 2026 JobCenter. Barcha huquqlar himoyalangan.</p></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
